@@ -18,7 +18,7 @@
 - 🌱 Currently enhancing my skills in **Next.js, and performance optimization**.  
 - 💻 Passionate about crafting **user-friendly and efficient web solutions** using modern technologies.  
 - 👨‍💻 Check out my work here: [**Portfolio**](https://rsaikiran92.github.io)  
-- 💬 Ask me about **React, Node.js, Express, Redux Toolkit, Tailwind CSS, MongoDB**  
+- 💬 Ask me about **JavaScript, React.js, Node.js, Express, Redux Toolkit, Tailwind CSS, MongoDB**  
 - 📫 Reach me at **saikiran92rk@gmail.com** 
 - 📄 [**Resume**](https://drive.google.com/file/d/11uSzLrKAIq_4as4gkrAAxi_nPxgtU1S3/view) | [**LinkedIn**](https://www.linkedin.com/in/r-sai-kiran-451a07232/)
 
