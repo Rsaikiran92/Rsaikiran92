@@ -88,7 +88,7 @@
 </a>
 
 <a href="https://rsaikiran92.github.io/" target="_blank">
-  <img src="https://img.shields.io/badge/portfolio-8A2BE2" />
+  <img src="https://img.shields.io/badge/portfolio-brightgreen?style=for-the-badge" />
 </a>
 <div align="center">
 <p><img src="https://readme-typing-svg.herokuapp.com?font=Architects+Daughter&amp;color=white&amp;size=20&amp;lines=Thanks!+For+Visiting+On+My+Profile!;See+You+Next-Time+Hope+u+like+it...👨🏻‍💻;" style="width: 50%;"></p>
