@@ -1,7 +1,7 @@
 <img width="100%" src="https://i.ibb.co/zWqFfMQx/Black-and-White-Simple-Art-Director-Linked-In-Banner.png" alt="Black-and-White-Simple-Art-Director-Linked-In-Banner" border="0">
 <h1 align="center">Hi 👋, I'm R Sai Kiran</h1>
 
-**Full Stack Web Developer (MERN Stack) with hands-on experience in building responsive and scalable web applications using HTML, CSS, JavaScript, React, Redux, Node.js, Express.js, and MongoDB. Skilled in developing intuitive user interfaces and implementing backend functionalities, including RESTful APIs and basic database design.**
+**Full Stack Web Developer (MERN Stack) with hands-on experience in building responsive and scalable web applications using HTML, CSS, JavaScript, React, Redux, Node.js, Express.js, MongoDB, and MySQL. Skilled in developing intuitive user interfaces and implementing backend functionalities, including RESTful APIs and basic database design.**
 
 
 **Experienced in working on real-world projects, contributing to both frontend and backend development, and ensuring smooth integration between client and server. Familiar with version control using Git and deploying applications on platforms like Netlify and Vercel.**
@@ -18,7 +18,7 @@
 - 🌱 Currently enhancing my skills in **Next.js, and performance optimization**.  
 - 💻 Passionate about crafting **user-friendly and efficient web solutions** using modern technologies.  
 - 👨‍💻 Check out my work here: [**Portfolio**](https://rsaikiran92.github.io)  
-- 💬 Ask me about **JavaScript, React.js, Node.js, Express, Redux Toolkit, Tailwind CSS, MongoDB**  
+- 💬 Ask me about **JavaScript, React.js, Node.js, Express, Redux Toolkit, MySQL, MongoDB**  
 - 📫 Reach me at **saikiran92rk@gmail.com** 
 - 📄 [**Resume**](https://drive.google.com/file/d/11uSzLrKAIq_4as4gkrAAxi_nPxgtU1S3/view) | [**LinkedIn**](https://www.linkedin.com/in/r-sai-kiran-451a07232/)
 
@@ -60,6 +60,8 @@
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+
 
 
 ### Tools & Platforms
