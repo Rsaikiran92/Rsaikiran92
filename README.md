@@ -26,7 +26,7 @@
 
 ## 💼 Professional Experience
 
-### **Application Specialist – Homepreneur Solutions Private Limited, Bengaluru** *(July 2023 - Jan 2024)*
+### **Full Stack Software Developer – Homepreneur Solutions Private Limited, Bengaluru** *(July 2023 - Jan 2024)*
 - **Group Tool** – Management Platform
   - Built responsive UI with **React, Redux Toolkit, Chakra UI**.  
   - Developed secure backend APIs using **Node.js, Express**, and **MongoDB**.  
